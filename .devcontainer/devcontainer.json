@@ -2,5 +2,6 @@
   "name": "Ubuntu",
   "dockerComposeFile": "docker-compose.yml",
   "service": "app",
-  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}"
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "initializeCommand": "ip route | grep default | awk '{print \"WINDOWS_HOST=\" $3}' | head -1 > ${localWorkspaceFolder}/.devcontainer/.env"
 }

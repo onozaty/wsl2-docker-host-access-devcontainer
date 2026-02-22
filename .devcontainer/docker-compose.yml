@@ -6,3 +6,5 @@ services:
     volumes:
       - ../..:/workspaces:cached
     command: sleep infinity
+    extra_hosts:
+      - "host.docker.internal:${WINDOWS_HOST}"
